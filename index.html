@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sharon ??</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.card{
+    max-width:700px;
+    margin:auto;
+    background:#222;
+    padding:30px;
+    border-radius:20px;
+}
+
+img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+h1{
+    color:#ff4d6d;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.hidden{
+    display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQTMzz4QCBnogUAmnMRnZwDjLMEElu2oSZm2U04AyeW4GKgtVJ5gc2cpaTZLmRrUu7QSPgnmU7-FsyGGCAlNQKF9c2jjr5cibU97ak_vBj45DUwNvwINpz2NLZYGL3-k4o9P79W9b5rFuwFL8GvRFHPJAr2gQQaDoR6oxgYxx9jhFd2mGI-s4LCeIYfUA/s320/1003063990.jpg" alt="Sharon">
+
+    <h1>Hey Sharon ??</h1>
+
+    <p>
+        I just wanted to create something small for you.
+     You’re not just someone I talk to anymore,<strong> you’re my favorite person and my happy place ??.</strong>
+    </p>
+
+<button onclick="showMessage()">
+   Don’t be shy… click ??
+</button>
+
+<p id="message">
+    Click the button many times and see the magic??
+</p>
+
+<script>
+
+const messages = [
+    "I hope you’re smiling right now ????",
+    "You’re kind of my favorite notification ??",
+    "If you were here, I’d probably be staring at you ??",
+    "You make simple moments feel special ?",
+    "Just in case you forgot… you’re amazing ??",
+    "I like the way you exist ????",
+    "You’re lowkey becoming my favorite habit ??",
+    "Still clicking? I like your curiosity ??",
+    "This is your reminder that you’re beautiful ??",
+    "I hope your heart felt that one ??",
+    "You’ve got my attention… and maybe more ??",
+    "Okay stop… you’re making me smile now ??",
+    "Every click = me thinking about you ??",
+    "You’re dangerously easy to like ????",
+    "I should probably stop, but I won’t ??"
+];
+
+let current = 0;
+
+function showMessage(){
+
+document.getElementById("message").innerText =
+messages[current];
+
+current++;
+
+if(current >= messages.length){
+    current = 0;
+}
+
+}
+
+</script>
+</body>
+</html>
